@@ -1,1 +1,1 @@
-$ionic serve -p $PORT --nolivereload
+$ionic serve -p $PORT --no-livereload
