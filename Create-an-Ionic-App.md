@@ -1,2 +1,2 @@
-$ ionic start MyEventManager blank
+$ ionic start MyEventManager blank  
 $ cd MyEventManager
