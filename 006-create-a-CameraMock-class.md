@@ -1,5 +1,7 @@
-    // create the mock class, and then tell our providers array to
-    // use that class (all of this inside the app.module.ts file
+create the mock class, and then tell our providers array to
+use that class (all of this inside the app.module.ts file
+Don’t forget to remove it before deploying your app :P
+
     import { Camera } from '@ionic-native/camera';
 
     class CameraMock extends Camera {
