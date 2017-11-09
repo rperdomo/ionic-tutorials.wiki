@@ -1,4 +1,4 @@
-1.[Home](https://github.com/<Username>/<Project Name>/wiki)
-+ [<FirstPageName>](https://github.com/<Username>/<Project Name>/wiki/<FirstPageName>)
-+ [<SecondPageName>](https://github.com/<Username>/<Project Name>/wiki/<SecondPageName>)
-+ [<ThirdPageName>](https://github.com/<Username>/<Project Name>/wiki/<ThirdPageName>)
+1.[Home](https://github.com/rperdomo/ionic-tutorials/wiki)
++ [FirstPageName](https://github.com/rperdomo/ionic-tutorials/wiki/FirstPageName)
++ [SecondPageName](https://github.com/rperdomo/ionic-tutorials/wiki/SecondPageName)
++ [ThirdPageName](https://github.com/rperdomo/ionic-tutorials/wiki/ThirdPageName)
